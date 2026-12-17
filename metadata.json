@@ -1,0 +1,6 @@
+{
+  "name": "حجز قاعات التدريب — المركز",
+  "description": "أداة تفاعلية لحجز قاعات التدريب وإدارة الإغلاقات المجدولة في المركز.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
